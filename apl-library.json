@@ -1,0 +1,20 @@
+{
+  "name": "matplotlib",
+  "package": "matplotlib",
+  "version": "1.0.0",
+  "title": "مكتبة matplotlib — الرسوم البيانية العلمية للغة APL",
+  "description": "الرسوم البيانية العلمية. كلمات عربية للغة APL تلف حزمة matplotlib.",
+  "entry": "matplotlib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "matplotlib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "matplotlib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-matplotlib"
+}
