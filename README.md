@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة matplotlib للغة APL
 
 الرسوم البيانية العلمية. كلمات عربية للغة APL تلف حزمة Python الحقيقية `matplotlib`.
